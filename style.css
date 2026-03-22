@@ -1,0 +1,112 @@
+body{
+    background-color: #f5f5f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-section{
+    display: flex;
+    flex-basis: column;
+    padding: 50px;
+    box-sizing: border-box;
+    width: 100%;
+/*    max-width: 600px;*/
+    
+    
+}
+.content-form{
+    width: 100%;
+    
+}
+
+h2{
+    text-align: center;
+    
+}
+p{
+    color: #666;
+    text-align: center;
+}
+.content-form form{
+    margin-top: 20px;
+}
+.input-group{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.input-group input[type="text"],
+.input-group input[type="email"],
+.content-form input[type="text"][placeholder="Subject"],
+.content-form textarea{
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    color: #666;
+    outline: none;
+}
+
+.input-group input[type="text"]:focus,
+.input-group input[type="email"]:focus,
+.content-form input[type="text"][placeholder="Subject"]:focus,
+.content-form textarea:focus,{
+    border: 20px solid #048020;
+}
+.input-group input[type="text"]{
+    width: calc(70% - 5px);
+}
+
+.input-group input[type="email"]{
+    width: calc(70% - 5px);
+    margin-left: 10px;
+    
+}
+.content-form input[type="text"][placeholder="Subject"]{
+    width: calc (100% - 20px);
+}
+.content-form textarea{
+    width: calc(100% - 20px);
+    height: 100px;
+    resize: none;
+}
+.content-form button{
+    background-color: #048020;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    width: 100px;
+    cursor: pointer;
+    transition: all .4s ease-in-out;
+    width: 100%
+    
+}
+.content-form button:hover{
+    background-color: #07551b;
+}
+.social-icons{
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5rem;
+    width: 600px;
+    position: relative;
+    top: 400px;
+    right: 500px;
+    
+    
+}
+.social-icons i{
+    padding: 10px 12px;
+    color: #fff;
+    border: 1px solid #ddd;
+    margin: 0 10px;
+    transition: all .4s ease-in-out;
+}
+.social-icons a:hover i{
+    color: #fff;
+    background-color: #048020;
+}
+
